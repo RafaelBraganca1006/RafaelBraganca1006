@@ -10,10 +10,9 @@ Currently finishing my Bachelor's thesis on **communication-adaptive Federated N
 
 ---
 
-- 🚀 Founded [MundoAI](https://www.tiktok.com/@mundoai_), an AI-generated content channel that reached **200K+ followers and 60M+ views**
-- 🤝 Board Member @ [Claude Builders Club Zurich](https://www.claudethzurich.com/) · [ETH Blockchain Club](https://eth-blockchain.org/) · BRASA Zürich
+- 🤝 Board Member @ [Claude Builders Club Zurich](https://www.claudethzurich.com/) · [ETH Blockchain Club](https://eth-blockchain.org/)
 - 💬 Languages: Portuguese 🇧🇷 (native) · English 🇺🇸 (C1) · German 🇨🇭 (C1) · Spanish 🇪🇸 (B1)
-- 🔗 Looking to collaborate on agentic AI systems, LLM pipelines, and applied ML.
+
 
 ---
 
