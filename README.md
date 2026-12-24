@@ -6,7 +6,7 @@ BSc Computer Science @ ETH Zurich · São Paulo 🇧🇷 → Zurich 🇨🇭
 
 ## About
 
-Currently finishing my Bachelor's thesis on **communication-adaptive Federated Neural Architecture Search** with Prof. Roger Wattenhofer at ETH Zurich. Previously Research Assistant at TUM's GenAI Lab (Professorship of Digital Marketing). Interested in agentic AI systems, applied ML, and blockchain infrastructure.
+Currently an **AI Engineer Intern at BMW** while finishing my degree at ETH Zurich. Previously Research Assistant at TUM's GenAI Lab (Professorship of Digital Marketing). Interested in agentic AI systems, applied ML, and finance.
 
 ---
 
